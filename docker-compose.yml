@@ -1,0 +1,21 @@
+services:
+  logic-console:
+    build: .
+    container_name: logic-console
+    command: ["--mode=server"]
+    ports:
+      - "8080:8080"
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+    tty: true
+
+  input-console:
+    build: .
+    container_name: input-console
+    command: ["--mode=input"]
+    environment:
+      - SERVER_URL=http://logic-console:8080
+    depends_on:
+      - logic-console
+    tty: true
+    stdin_open: true

@@ -1,0 +1,15 @@
+## [Standard .NET GitIgnore]
+[Bb]in/
+[Oo]bj/
+[Tt]est[Rr]esults/
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+.idea/
+.DS_Store
+# Custom payload for performance testing
+# tests/StringCalculator.Tests/payload_10kb.txt  <- Se vuoi caricarlo lo lasciamo commentato

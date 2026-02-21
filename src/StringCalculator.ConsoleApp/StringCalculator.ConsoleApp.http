@@ -1,0 +1,6 @@
+@StringCalculator.ConsoleApp_HostAddress = http://localhost:5181
+
+GET {{StringCalculator.ConsoleApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
